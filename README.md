@@ -57,7 +57,8 @@ Output:
 
 ```
 Result: 8
-```
+```<img width="279" height="137" alt="image" src="https://github.com/user-attachments/assets/5f722a7d-b09d-46c2-9dd2-cc7dbd05e2d5" />
+
 
 ---
 
@@ -108,4 +109,5 @@ README.md
 
 This project demonstrates how simple AI concepts can be applied to enhance basic applications. It provides a foundation for understanding how natural language input can be processed and used in interactive systems.
 
----
+
+
